@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<link href="https://sitename.example/guppy_ccr/performance/" rel="canonical"/>
+<link href="../building/assembly/" rel="prev"/>
+<link href="../appendix/" rel="next"/>
+<link href="../../assets/images/favicon.png" rel="icon"/>
+<meta content="mkdocs-1.6.1, mkdocs-material-9.8.2" name="generator"/>
+<title>[Protected] Performance - OpenBreather</title>
+<link href="../../assets/stylesheets/main.57a0d79d.min.css" rel="stylesheet"/>
+<link href="../../assets/stylesheets/palette.fb2fffe2.min.css" rel="stylesheet"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css?family=Rubik:300,300i,400,400i,700,700i%7CRed+Hat+Text:400,400i,700,700i&amp;display=fallback" rel="stylesheet"/>
+<style>:root{--md-text-font:"Rubik";--md-code-font:"Red Hat Text"}</style>
+<link href="../../stylesheets/extra.css" rel="stylesheet"/>
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body data-md-color-accent="blue" data-md-color-primary="yellow" data-md-color-scheme="default" dir="ltr">
+<input autocomplete="off" class="md-toggle" data-md-toggle="drawer" id="__drawer" type="checkbox"/>
+<input autocomplete="off" class="md-toggle" data-md-toggle="search" id="__search" type="checkbox"/>
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav aria-label="Header" class="md-header__inner md-grid">
+<a aria-label="OpenBreather" class="md-header__button md-logo" data-md-component="logo" href="../.." title="OpenBreather">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.2 11.2c1.77 0 3.2 1.43 3.2 3.2s-1.43 3.2-3.2 3.2S4 16.17 4 14.4s1.43-3.2 3.2-3.2m7.6 4.8a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m.4-12A4.8 4.8 0 0 1 20 8.8c0 2.65-2.15 4.8-4.8 4.8a4.8 4.8 0 0 1-4.8-4.8c0-2.65 2.15-4.8 4.8-4.8"></path></svg>
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+            OpenBreather
+          </span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+            
+              [Protected] Performance
+            
+          </span>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" style="display:none !important">1CENvaYKSPDU9ltRtjF/Xg==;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</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav aria-label="Table of contents" class="md-nav md-nav--secondary">
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<div id="mkdocs-encrypted-content" style="display:none">O7MYf4WiT0aeCb8cMzY0bw==;9dYlZuaTvs08xECR1ssX8aYDw4iti4bXu/608CIVlx+RmQlmQ/aHjM8YshLvOKaY</div>
+<div id="mkdocs-decrypted-content" style="display:none">
+<form class="md-content__inner md-typeset" id="mkdocs-decrypt-form">
+<h1>Encrypted content</h1>
+<p>Please enter the password to view.</p>
+<input class="md-input" id="mkdocs-content-password" placeholder="Password" type="password"/>
+<p id="mkdocs-decrypt-msg"></p>
+</form>
+</div>
+<script type="text/javascript">
+var encryptcontent_id = "encryptcontent_1";
+var encryptcontent_path = "guppy_ccr/performance/";
+var decryption_failure_message = "Invalid password.";
+var encryptcontent_keystore = ["Yx58J4doozEhTlvaz58vyQ==;948RkJ9XP/oJlEMrqFxvHGhlBoLiPBLidvAFVzmkJNUrflqujD5W+iATnKQ+MyGCFDeqyXZE3K4gy23ko5TtjCRlhFSJsYjYrQ8sQcK76TgoQE5FLAVPqfU47xyPwPnv;RFbiCuB46dsgLxpNIu5cHg=="];
+var encryptcontent_obfuscate = 0;
+
+const encryptcontent_event = new Event("encryptcontent_event");
+var encryptcontent_done = false;
+</script>
+<script type="module">
+if (!window.hasOwnProperty("init_decryptor")) {
+    import("../../assets/javascripts/decrypt-contents.js");
+} else {
+    init_decryptor();
+}
+</script>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+</main>
+<footer class="md-footer">
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" rel="noopener" target="_blank">
+      Material for MkDocs
+    </a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": [], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+<script src="../../javascripts/mathjax.js"></script>
+<script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+</body>
+</html>
