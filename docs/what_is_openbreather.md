@@ -11,12 +11,12 @@ OpenBreather is an [open-source](https://en.wikipedia.org/wiki/Open-source_hardw
 <!-- Essentially a more concentrated version of the tradition homebuilt rebreather section which exists on websites such as [Rebreathersite](https://therebreathersite.nl/homebuilder-models/).   -->
  
 ## Who is this for? 
-Any rebreather enthusiast interested in the extremely rewarding hobby of constructing homebuilt rebreathers!
+Any rebreather enthusiast interested in the rewarding hobby of constructing homebuilt rebreathers.
 
 
 
 
-## OpenBreather is ^^NOT^^ a substitute for commercially available rebreathers or rebreather training/certification! {: .center-text}
+## OpenBreather is ^^NOT^^ a substitute for commercially available rebreathers or rebreather training. {: .center-text}
 
 
 

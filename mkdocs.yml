@@ -56,6 +56,7 @@ nav:
       - Work of breathing: guppy_ccr/analysis/work_of_breathing.md
       - O-ring selection: guppy_ccr/analysis/o-ring_selection.md
     - Building:
+      - Requried tools: guppy_ccr/building/required_tools.md
       - Acquiring parts and components: guppy_ccr/building/acquiring_parts_and_components.md
       - Preparation: guppy_ccr/building/preparation.md
       - Assembly: guppy_ccr/building/assembly.md

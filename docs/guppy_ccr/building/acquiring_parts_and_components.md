@@ -61,6 +61,7 @@
 | P29 | 1" belt slide                       | Belt Slide - DGX S/S {1 in or 2.5 cm}                                                                                      | 2                  | [Dive Gear Express](https://www.divegearexpress.com/dgx-s-s-1-in-2-5-cm-belt-slide)                  |                                               
 | P30 | 1" female buckle                    | DGX Plastic Slide-Release Buckle {1 in or 2.5 cm}                                                                          | 1                  | [Dive Gear Express](https://www.divegearexpress.com/dgx-plastic-slide-release-buckle-1-in-2-5-cm)    | Both male and female are purchased together. 
 | P31 | 1" male buckle                      | DGX Plastic Slide-Release Buckle {1 in or 2.5 cm}                                                                          | 1                  | [Dive Gear Express](https://www.divegearexpress.com/dgx-plastic-slide-release-buckle-1-in-2-5-cm)    | Both male and female are purchased together. 
+| P32 | 304 Stainless Steel Wire            | Round Bend-and-Stay Multipurpose 304 Stainless Steel Wire Matte Finish, 1-Foot Long, 0.012" Diameter                       | 1                  | [McMaster-Carrs](https://www.mcmaster.com/6517K62/)                                               |  
 
 
 
@@ -70,12 +71,10 @@
 
 
 
-
-
-
+<!-- 
 
 | Method      | Description                          |
 | ----------- | ------------------------------------ |
 | `GET`       | :material-check:     Fetch resource  |
 | `PUT`       | :material-check-all: Update resource |
-| `DELETE`    | :material-close:     Delete resource |
+| `DELETE`    | :material-close:     Delete resource | -->

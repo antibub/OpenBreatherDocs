@@ -1,6 +1,15 @@
 # CO2 Scrubber Bedlife Estimation
+The following is a single set of example calculations for scrubber bedlife. In reality this design process should be done iteratively, ideally using a spreadsheet or custom program to automate calculations for different parameters.  
 
-Calculations made following this Navy dive [manual](https://apps.dtic.mil/sti/tr/pdf/ADA160181.pdf). Slight modifications made to account for dead volume.
+
+My approach to estimating scrubber bedlife is somewhat simplistic:
+
+1. Design a satisfactory axial flow proxy scrubber using the Navy dive manual
+2. Based of the testing done in (insert research paper) I am making a VERY general assumption that a conventionally dimensioned radial in-counterlung scrubber which contains the same amount of absorbent would be as good or better than the proxy scrubber in terms of scrubber bedlife.
+
+This is my first somewhat bumbling attempt at this kind of analysis, I would have preferred a more rigorous approach possibly using CFD software of some kind. If you have any ideas please help me out!
+<!-- 
+Calculations made following this Navy dive [manual](https://apps.dtic.mil/sti/tr/pdf/ADA160181.pdf). Slight modifications made to account for dead volume. -->
 
 ## Pre-conditions
 

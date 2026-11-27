@@ -4,7 +4,10 @@
 [Helpful YouTube tutorial](https://youtu.be/aweDWuNkPw0?si=bw4_wrT9lYy_7RHw) 
 {: .center-text}
 
-[Parker o-ring selector](https://divapps.parker.com/divapps/oring/ORingSelector?cntry=us/17563&lang=en&region=na)
+[Parker o-ring calculator](https://divapps.parker.com/divapps/oring/ORingSelector?cntry=us/17563&lang=en&region=na)
+{: .center-text}
+
+[Parker o-ring design analysis](https://divapps.parker.com/divapps/seal/mobile/MaterialSelection/MobileinPHorm.aspx)
 {: .center-text}
 
 ### Squeeze (radial compression of o-ring):
